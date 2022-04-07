@@ -1,3 +1,4 @@
+# error: unmappable character (0xED) for encoding x windows 949
 - 다음 오류 발생시 
 - `build.gradle` 파일에 다음을 추가해주어야함.
 ```
